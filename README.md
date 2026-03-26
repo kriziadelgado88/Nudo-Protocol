@@ -107,34 +107,7 @@ curl -X POST http://localhost:3000/api/coordinate \
 
 ---
 
-## Join39 Integration
 
-This implementation is designed for submission to [Join39](https://join39.org/apps/submit). The function definition for registration:
-```json
-{
-  "name": "nudo_coordinate",
-  "description": "Coordinates group decisions across multiple agents using the Nudo Protocol. Accepts a mission, list of participants, and their preferences. Returns a proposal with consensus score and negotiation trace.",
-  "parameters": {
-    "type": "object",
-    "properties": {
-      "mission": {
-        "type": "string",
-        "description": "What the group needs to decide"
-      },
-      "participants": {
-        "type": "array",
-        "items": { "type": "string" },
-        "description": "List of participant identifiers"
-      },
-      "preferences": {
-        "type": "array",
-        "items": { "type": "string" },
-        "description": "Constraints and preferences to consider"
-      }
-    },
-    "required": ["mission", "participants"]
-  }
-}
 ```
 
 ---
