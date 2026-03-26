@@ -1,0 +1,15 @@
+{
+  "name": "nudo-coordinator",
+  "version": "1.0.0",
+  "description": "Multi-agent coordination protocol for group planning. Reference implementation of the Nudo Protocol on Join39.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["multi-agent","coordination","nudo-protocol","join39","a2a","mcp"],
+  "author": "Krizia",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
